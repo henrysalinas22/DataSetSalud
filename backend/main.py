@@ -1,18 +1,10 @@
 from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 
 from backend.schemas import PatientInput, PredictionResponse
 from backend.services import MODEL_PATH, predict_risk
 
 app = FastAPI(title="DataSetSalud API", version="1.0.0")
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=False,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
 
 
 @app.get("/health")
@@ -26,3 +18,6 @@ def predict(patient: PatientInput) -> PredictionResponse:
         return predict_risk(patient)
     except FileNotFoundError as error:
         raise HTTPException(status_code=503, detail=str(error)) from error
+
+
+app.mount("/", StaticFiles(directory="frontend", html=True), name="frontend")

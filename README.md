@@ -1,3 +1,9 @@
+---
+title: DataSetSalud
+sdk: docker
+app_port: 7860
+---
+
 # DataSetSalud
 
 Prototipo académico para estimar el riesgo de diabetes a partir de datos clínicos y hábitos. El resultado es orientativo y no reemplaza un diagnóstico profesional.
@@ -13,7 +19,7 @@ DataSetSalud/
 ├── models/
 │   └── diabetes_model.joblib   # generado al entrenar
 ├── backend/
-│   ├── main.py                 # rutas y configuración FastAPI/CORS
+│   ├── main.py                 # rutas API y frontend estático
 │   ├── schemas.py              # validación Pydantic v2
 │   └── services.py             # carga del modelo y predicción
 └── frontend/
@@ -46,14 +52,14 @@ El script imprime y genera `resultados_metricas.md`, con Accuracy, Precision, Re
 
 ## API
 
-Después de entrenar el modelo, inicia FastAPI desde la raíz:
+Después de entrenar el modelo, inicia FastAPI desde la raíz. La misma aplicación sirve el frontend en `/` y la API:
 
 ```powershell
-python -m uvicorn backend.main:app --reload
+python -m uvicorn backend.main:app --host 0.0.0.0 --port 7860 --reload
 ```
 
-- `GET http://127.0.0.1:8000/health`: estado de la API y disponibilidad del archivo del modelo.
-- `POST http://127.0.0.1:8000/predict`: recibe `edad`, `imc`, `glucosa_mg_dl`, `presion_sistolica`, `nivel_actividad`, `antecedentes_familiares`, `fumador`, `colesterol_mg_dl` y `horas_sueno`; retorna la clase predicha, el porcentaje estimado y un mensaje.
+- `GET http://127.0.0.1:7860/health`: estado de la API y disponibilidad del archivo del modelo.
+- `POST http://127.0.0.1:7860/predict`: recibe `edad`, `imc`, `glucosa_mg_dl`, `presion_sistolica`, `nivel_actividad`, `antecedentes_familiares`, `fumador`, `colesterol_mg_dl` y `horas_sueno`; retorna la clase predicha, el porcentaje estimado y un mensaje.
 
 Ejemplo de cuerpo JSON:
 
@@ -71,14 +77,15 @@ Ejemplo de cuerpo JSON:
 }
 ```
 
-La documentación interactiva de FastAPI queda disponible en `http://127.0.0.1:8000/docs`.
+La documentación interactiva de FastAPI queda disponible en `http://127.0.0.1:7860/docs`.
 
-## Frontend
+## Docker y Hugging Face Spaces
 
-Con la API en ejecución, abre otra terminal en la raíz del proyecto y sirve los archivos estáticos:
+El `Dockerfile` instala las dependencias, incluye `backend/`, `frontend/` y el modelo serializado, y ejecuta Uvicorn en el puerto `7860`. Para probar la imagen localmente:
 
-```powershell
-python -m http.server 5500 --directory frontend
+```bash
+docker build -t datasetsalud .
+docker run --rm -p 7860:7860 datasetsalud
 ```
 
-Abre `http://127.0.0.1:5500`. El formulario envía los nueve datos a `http://127.0.0.1:8000/predict` y presenta el riesgo estimado y su probabilidad.
+Abre `http://127.0.0.1:7860`. Para Hugging Face Spaces, crea un Space con SDK **Docker** y publica los archivos del proyecto, incluyendo `models/diabetes_model.joblib`. El encabezado YAML de este README declara el SDK Docker y el puerto 7860.

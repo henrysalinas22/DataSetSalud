@@ -1,7 +1,7 @@
 const form = document.querySelector("#patient-form");
 const result = document.querySelector("#result");
 const submitButton = document.querySelector("#submit-button");
-const apiUrl = "http://127.0.0.1:8000/predict";
+const apiUrl = "/predict";
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
