@@ -6,8 +6,8 @@
   <meta name="description" content="Estimación orientativa de riesgo de diabetes">
   <meta name="theme-color" content="#f7fbfe">
   <title>Evaluación de riesgo | DataSetSalud</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -15,9 +15,8 @@
       <nav class="navbar" aria-label="Navegación principal">
         <div class="brand">
           <span class="brand-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none">
-              <circle cx="24" cy="24" r="24" fill="currentColor"/>
-              <path d="M24 13v22M13 24h22" stroke="white" stroke-width="4" stroke-linecap="round"/>
+            <svg width="24" height="24" viewBox="0 0 48 48" fill="none">
+              <path d="M24 13v22M13 24h22" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
             </svg>
           </span>
           <span class="brand-copy">
@@ -27,14 +26,14 @@
         </div>
 
         <a class="nav-active" href="/" aria-current="page">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+          <svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none">
             <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
           <span>Inicio</span>
         </a>
 
         <div class="wellness-badge">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+          <svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none">
             <path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
             <path d="M6.5 11h3l1.5-2.5 2.1 5 1.5-2.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -45,21 +44,21 @@
 
     <main class="workspace">
       <div class="top-pulse" aria-hidden="true">
-        <svg viewBox="0 0 190 90" fill="none">
+        <svg width="220" height="104" viewBox="0 0 190 90" fill="none">
           <path d="M3 47h45l17-28 25 57 23-43 13 14h61" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
       <div class="bottom-waves" aria-hidden="true">
-        <svg viewBox="0 0 1440 180" preserveAspectRatio="none">
-          <path d="M0 72c220 78 440 65 680 12 300-67 500-65 760 15v81H0V72Z" fill="#c6e4f2" fill-opacity=".26"/>
-          <path d="M0 111c260-69 492-28 732 13 277 47 498 25 708-44v100H0v-69Z" fill="#b9ddec" fill-opacity=".25"/>
+        <svg width="220" height="120" viewBox="0 0 220 120" preserveAspectRatio="none">
+          <path d="M0 45c42 30 82 22 119 8 38-15 69-17 101 2v65H0V45Z" fill="#c6e4f2" fill-opacity=".34"/>
+          <path d="M0 78c44-26 77-18 113 0 41 20 72 15 107-8v50H0V78Z" fill="#b9ddec" fill-opacity=".32"/>
         </svg>
       </div>
 
       <div class="content-grid">
         <section class="intro-panel" aria-labelledby="page-title">
           <span class="intro-pill">
-            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+            <svg width="18" height="18" aria-hidden="true" viewBox="0 0 20 20" fill="none">
               <path d="M10 2.5v15M2.5 10h15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
             </svg>
             Evaluación Médica
@@ -70,19 +69,19 @@
           <ul class="benefit-list">
             <li>
               <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3s6 6.3 6 11a6 6 0 1 1-12 0c0-4.7 6-11 6-11Z" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3s6 6.3 6 11a6 6 0 1 1-12 0c0-4.7 6-11 6-11Z" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </span>
               <span>Prevención es salud</span>
             </li>
             <li>
               <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11h3l1.5-2.5 2.1 5 1.5-2.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11h3l1.5-2.5 2.1 5 1.5-2.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
               <span>Cuida tu bienestar</span>
             </li>
             <li>
               <span class="benefit-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 4h8a2 2 0 0 1 2 2v15H6V6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 4.5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2H9v-2Zm0 7h6m-6 4h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 4h8a2 2 0 0 1 2 2v15H6V6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 4.5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2H9v-2Zm0 7h6m-6 4h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
               <span>Conoce tu riesgo</span>
             </li>
@@ -91,7 +90,7 @@
 
         <form id="patient-form" class="form-card">
           <span class="card-emblem" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none">
+            <svg width="32" height="32" viewBox="0 0 48 48" fill="none">
               <rect x="7" y="6" width="34" height="36" rx="8" stroke="currentColor" stroke-width="2.5"/>
               <rect x="13" y="12" width="22" height="12" rx="3" fill="currentColor" fill-opacity=".22"/>
               <path d="M16 19h4l2-3 3.5 6 2-3H32M17 31h14m-11 5h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -107,21 +106,21 @@
           <div class="fields">
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M5 21a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M5 21a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
                 Edad
               </span>
               <span class="input-wrap"><input name="edad" type="number" min="0" max="120" step="1" required><span class="unit">años</span></span>
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 16l3-7 3 5 2-3 4 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 16l3-7 3 5 2-3 4 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
                 IMC
               </span>
               <span class="input-wrap"><input name="imc" type="number" min="0.1" step="0.1" required><span class="unit">kg/m²</span></span>
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3s6 6.3 6 11a6 6 0 1 1-12 0c0-4.7 6-11 6-11Z" stroke="currentColor" stroke-width="1.8"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3s6 6.3 6 11a6 6 0 1 1-12 0c0-4.7 6-11 6-11Z" stroke="currentColor" stroke-width="1.8"/></svg>
                 Glucosa (mg/dL)
               </span>
               <span class="input-wrap"><input name="glucosa_mg_dl" type="number" min="0.1" step="0.1" required><span class="unit">mg/dL</span></span>
@@ -129,7 +128,7 @@
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2.2-6 4.1 12 2.2-6H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2.2-6 4.1 12 2.2-6H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Presión sistólica (mmHg)
               </span>
               <span class="input-wrap"><input name="presion_sistolica" type="number" min="0.1" step="0.1" required><span class="unit">mmHg</span></span>
@@ -137,7 +136,7 @@
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v18m-5-7 5 5 5-5M7 5l5-2 5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v18m-5-7 5 5 5-5M7 5l5-2 5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Nivel de actividad
               </span>
               <select name="nivel_actividad" required>
@@ -149,7 +148,7 @@
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20m7-9a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-7a4 4 0 0 1 0 7m5 9v-1.5a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20m7-9a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-7a4 4 0 0 1 0 7m5 9v-1.5a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Antecedentes familiares
               </span>
               <select name="antecedentes_familiares" required>
@@ -160,7 +159,7 @@
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 3c5-1 9 1 10 5 1 5-4 7-5 12-.3 1-2 1-2 0 0-5-5-7-4-12 .2-2 1-4 1-5Zm10 8c2-1 4-1 6 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m4 4 15 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 3c5-1 9 1 10 5 1 5-4 7-5 12-.3 1-2 1-2 0 0-5-5-7-4-12 .2-2 1-4 1-5Zm10 8c2-1 4-1 6 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m4 4 15 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
                 ¿Fumador?
               </span>
               <select name="fumador" required>
@@ -171,14 +170,14 @@
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2-5 4 10 2-5h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2-5 4 10 2-5h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
                 Colesterol (mg/dL)
               </span>
               <span class="input-wrap"><input name="colesterol_mg_dl" type="number" min="0.1" step="0.1" required><span class="unit">mg/dL</span></span>
             </label>
             <label>
               <span class="field-label">
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-3 3 7 3-10 2 6h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h3l2-3 3 7 3-10 2 6h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Horas de sueño
               </span>
               <span class="input-wrap"><input name="horas_sueno" type="number" min="0.1" max="24" step="0.1" required><span class="unit">h / día</span></span>
@@ -188,7 +187,7 @@
           <button id="submit-button" type="submit">Evaluar riesgo</button>
 
           <p class="medical-note">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5m0-8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5m0-8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             <span>Esta estimación no es un diagnóstico médico ni sustituye la consulta con un profesional.</span>
           </p>
           <section id="result" class="result" aria-live="polite" hidden></section>
@@ -201,7 +200,7 @@
               <span class="live-dot" aria-hidden="true"></span>
               <span>Monitoreo preventivo</span>
             </div>
-            <svg class="monitor-illustration" viewBox="0 0 300 340" role="img" aria-label="Ilustración de un medidor de glucosa">
+            <svg class="monitor-illustration" width="220" height="250" viewBox="0 0 300 340" role="img" aria-label="Ilustración de un medidor de glucosa">
               <defs>
                 <linearGradient id="monitor-body" x1="75" y1="50" x2="226" y2="285" gradientUnits="userSpaceOnUse">
                   <stop stop-color="#fff"/>
@@ -233,7 +232,7 @@
             </svg>
             <div class="visual-caption">
               <span class="caption-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
               </span>
               <span><strong>Pequeños pasos,</strong><br>grandes cambios para tu salud.</span>
             </div>
@@ -246,7 +245,7 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <p class="footer-motto">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11h3l1.5-2.5 2.1 5 1.5-2.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11h3l1.5-2.5 2.1 5 1.5-2.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           Detecta a tiempo, vive mejor
         </p>
         <div class="footer-badges" aria-label="Nuestros valores">

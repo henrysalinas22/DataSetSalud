@@ -14,6 +14,12 @@
   --line: #d7e3eb;
 }
 
+svg {
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -53,7 +59,7 @@ select {
 .navbar {
   display: grid;
   width: min(100% - 64px, 1440px);
-  min-height: 82px;
+  min-height: 70px;
   grid-template-columns: minmax(240px, 1fr) minmax(140px, 1fr) minmax(220px, 1fr);
   align-items: center;
   margin: 0 auto;
@@ -70,12 +76,23 @@ select {
 .brand-icon,
 .brand-icon svg {
   display: block;
-  width: 46px;
-  height: 46px;
+  width: 24px;
+  height: 24px;
 }
 
 .brand-icon {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blue);
   color: var(--blue);
+}
+
+.brand-icon svg {
+  color: #fff;
 }
 
 .brand-copy {
@@ -100,7 +117,7 @@ select {
   position: relative;
   display: inline-flex;
   width: fit-content;
-  height: 82px;
+  height: 70px;
   align-items: center;
   gap: 9px;
   padding: 0 12px;
@@ -122,8 +139,8 @@ select {
 }
 
 .nav-active svg {
-  width: 19px;
-  height: 19px;
+  width: 24px;
+  height: 24px;
 }
 
 .wellness-badge {
@@ -142,8 +159,8 @@ select {
 }
 
 .wellness-badge svg {
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
 }
 
 .workspace {
@@ -153,7 +170,7 @@ select {
   flex: 1 0 auto;
   align-items: center;
   overflow: hidden;
-  padding: 36px 32px 42px;
+  padding: 22px 32px 24px;
   isolation: isolate;
 }
 
@@ -172,30 +189,37 @@ select {
   position: absolute;
   top: 18px;
   right: 3.5%;
-  width: clamp(130px, 15vw, 210px);
+  width: min(220px, 15vw);
+  max-width: 220px;
+  max-height: 120px;
   color: #0f5288;
   opacity: 0.09;
+  pointer-events: none;
   transform: rotate(-4deg);
 }
 
 .top-pulse svg,
 .bottom-waves svg {
   display: block;
-  width: 100%;
+  max-width: 220px;
+  max-height: 120px;
+  pointer-events: none;
 }
 
 .bottom-waves {
   position: absolute;
   right: 0;
   bottom: 0;
-  left: 0;
+  width: 220px;
+  max-width: 220px;
+  height: 120px;
   z-index: -1;
-  height: 180px;
   pointer-events: none;
 }
 
 .bottom-waves svg {
-  height: 100%;
+  width: 220px;
+  height: 120px;
 }
 
 .intro-panel {
@@ -218,8 +242,8 @@ select {
 }
 
 .intro-pill svg {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
 }
 
 .intro-panel h1 {
@@ -270,14 +294,14 @@ select {
 }
 
 .benefit-icon svg {
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
 }
 
 .form-card {
   position: relative;
   min-width: 0;
-  padding: 43px clamp(24px, 3vw, 40px) 25px;
+  padding: 36px clamp(24px, 3vw, 40px) 18px;
   border: 1px solid rgb(255 255 255 / 90%);
   border-radius: 20px;
   background: #fff;
@@ -301,15 +325,15 @@ select {
 }
 
 .card-emblem svg {
-  width: 33px;
-  height: 33px;
+  width: 32px;
+  height: 32px;
 }
 
 .form-heading {
   display: flex;
   align-items: center;
   gap: 14px;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
   color: #54758a;
   text-align: center;
 }
@@ -344,14 +368,14 @@ select {
 .fields {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 17px 18px;
+  gap: 12px 16px;
 }
 
 .fields label {
   display: grid;
   min-width: 0;
   align-content: start;
-  gap: 7px;
+  gap: 5px;
   color: #38556a;
   font-size: 0.79rem;
   font-weight: 660;
@@ -365,8 +389,8 @@ select {
 }
 
 .field-label svg {
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   flex: 0 0 auto;
   color: #5385a5;
   stroke-linecap: round;
@@ -383,8 +407,8 @@ select {
   display: block;
   width: 100%;
   min-width: 0;
-  min-height: 43px;
-  padding: 9px 12px;
+  min-height: 40px;
+  padding: 8px 11px;
   border: 1px solid #cbd5e1;
   border-radius: 9px;
   outline: none;
@@ -435,7 +459,7 @@ select {
 
 .field-help {
   color: #8293a0;
-  font-size: 0.67rem;
+  font-size: 0.64rem;
   font-weight: 450;
   line-height: 1.35;
 }
@@ -444,11 +468,11 @@ select {
   position: relative;
   display: flex;
   width: 100%;
-  min-height: 49px;
+  min-height: 45px;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-top: 21px;
+  margin-top: 15px;
   padding: 11px 16px;
   border: 0;
   border-radius: 10px;
@@ -462,8 +486,8 @@ select {
 }
 
 #submit-button::before {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
   background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3v5a4 4 0 0 0 8 0V3M4 3h4m4 0h4m-6 9v2a4 4 0 0 0 8 0v-1'/%3E%3Ccircle cx='18' cy='11' r='2'/%3E%3C/svg%3E");
   content: "";
 }
@@ -496,15 +520,15 @@ select {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  margin: 13px 0 0;
+  margin: 9px 0 0;
   color: #748897;
   font-size: 0.71rem;
   line-height: 1.5;
 }
 
 .medical-note svg {
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   flex: 0 0 auto;
   margin-top: 1px;
   color: #5e86a0;
@@ -691,7 +715,8 @@ select {
 .monitor-illustration {
   display: block;
   width: 100%;
-  max-height: 355px;
+  max-width: 220px;
+  max-height: 280px;
   margin: 1px auto -3px;
 }
 
@@ -725,8 +750,8 @@ select {
 }
 
 .caption-icon svg {
-  width: 17px;
-  height: 17px;
+  width: 18px;
+  height: 18px;
 }
 
 .visual-footnote {
@@ -748,7 +773,7 @@ select {
 
 .site-footer::before {
   position: absolute;
-  top: -26px;
+  top: -20px;
   right: -3%;
   left: -3%;
   height: 43px;
@@ -762,7 +787,7 @@ select {
   position: relative;
   display: flex;
   width: min(100% - 64px, 1440px);
-  min-height: 72px;
+  min-height: 56px;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
@@ -781,8 +806,8 @@ select {
 }
 
 .footer-motto svg {
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
   color: #a6e2e4;
 }
 
@@ -903,12 +928,12 @@ select {
   }
 
   .benefit-icon svg {
-    width: 19px;
-    height: 19px;
+    width: 24px;
+    height: 24px;
   }
 
   .form-card {
-    padding: 43px clamp(19px, 5vw, 34px) 22px;
+    padding: 40px clamp(19px, 5vw, 34px) 20px;
   }
 
   .footer-inner {
@@ -922,10 +947,14 @@ select {
     min-height: 68px;
   }
 
-  .brand-icon,
-  .brand-icon svg {
+  .brand-icon {
     width: 40px;
     height: 40px;
+  }
+
+  .brand-icon svg {
+    width: 24px;
+    height: 24px;
   }
 
   .brand {
@@ -948,8 +977,8 @@ select {
   }
 
   .wellness-badge svg {
-    width: 17px;
-    height: 17px;
+    width: 24px;
+    height: 24px;
   }
 
   .workspace {
@@ -991,8 +1020,8 @@ select {
   }
 
   .benefit-icon svg {
-    width: 17px;
-    height: 17px;
+    width: 24px;
+    height: 24px;
   }
 
   .form-card {
